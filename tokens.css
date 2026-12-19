@@ -1,0 +1,29 @@
+/* 孙载博 · 作品集 2026 — 白盒个展 / 设计变量
+   旧页（归档）仍读这份变量；新页另用 --surface / --site-max / --gutter。 */
+:root{
+  --paper:#f1efe8;
+  --paper-deep:#e8e5dc;
+  --ink:#12120f;
+  --muted:#5f5d55;
+  --line:rgba(18,18,15,.16);
+  --blue:#1f3cf0;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --latin:"Inter","Helvetica Neue",Arial,sans-serif;
+  --pad:clamp(20px,4vw,52px);
+  --maxw:1240px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+
+  /* new long page */
+  --surface:#fbfaf6;
+  --blue-lift:#92a4ff;
+  --muted-light:#c9c8c1;
+  --line-dark:rgba(241,239,232,.22);
+  --site-max:1320px;
+  --gutter:clamp(20px,4vw,56px);
+  --head-h:64px;
+  --rail-h:440px;
+  --rail-h-book:420px;
+  --rail-h-pack:380px;
+  --focus:2px solid var(--blue);
+}

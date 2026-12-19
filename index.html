@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>孙载博 · 作品集 2026</title>
+  <meta name="description" content="孙载博的作品集 2026：南洋理通海报、POPLAB 书籍设计与大白兔包装；先看作品，再看它们是怎么被做出来的。">
+  <meta name="theme-color" content="#f1efe8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="孙载博 · 作品集 2026">
+  <meta property="og:description" content="海报、书籍、包装，以及这些作品是怎么做出来的。">
+  <meta property="og:url" content="https://qweedwa.github.io/">
+  <meta property="og:image" content="https://qweedwa.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/works/thumb/s01.webp" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-serif-sc-700.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-sans-sc-400.woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="home.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script>
+  /* 图片兜底：加载中断时重取一次；主视觉再失败就换大图（data-fallback）。
+     放 head 里是因为 01 首图可能比 defer 的 home.js 更早报错。 */
+  (function () {
+    var retried = new WeakSet();
+    document.addEventListener('error', function (event) {
+      var el = event.target;
+      if (!el || el.tagName !== 'IMG' || el.id === 'lb-img') return;
+      var src = el.getAttribute('src');
+      if (!src || /^(data|blob):/i.test(src)) return;
+      if (!retried.has(el)) {
+        retried.add(el);
+        el.src = src + (src.indexOf('?') === -1 ? '?' : '&') + 'retry=' + Date.now();
+        return;
+      }
+      var fallback = el.getAttribute('data-fallback');
+      if (fallback && el.getAttribute('src') !== fallback) el.src = fallback;
+    }, true);
+  })();
+  </script>
+  <script src="home.js" defer></script>
+  <noscript><style>.desk-nav{display:flex!important;flex-wrap:wrap;gap:4px 18px}.menu-btn{display:none!important}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="孙载博，作品集 2026，回到顶部">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <h1 class="brand-name">孙载博</h1>
+        <span class="brand-sub">作品集 2026</span>
+      </a>
+      <nav class="desk-nav" aria-label="主导航">
+        <a href="#posters">海报</a>
+        <a href="#books">书</a>
+        <a href="#packaging">包装</a>
+        <a href="#method">做法</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="menu-lines" aria-hidden="true"></span>目录
+      </button>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- 16:08 按反馈删去首屏 hero（slogan 与 S01 大图）；作品直接从 01 海报开始。
+         页头品牌名承担 h1（"孙载博"），不再额外放隐藏标题。 -->
+
+    <!-- ============ 展目录 ============ -->
+    <nav class="directory" aria-label="展目录">
+      <div class="wrap">
+        <div class="directory-head">
+          <p class="kicker">展目录 / CONTENTS</p>
+          <p class="dir-note">按 01 → 04 走一遍；每一区换一种看法。</p>
+        </div>
+        <ol class="dir-list">
+          <li><a href="#posters">
+            <span class="dir-no">01</span>
+            <span class="dir-name">海报</span>
+            <span class="dir-sub">南洋理通 · 早期海报</span>
+            <span class="dir-count">3 + 12 张</span>
+          </a></li>
+          <li><a href="#books">
+            <span class="dir-no">02</span>
+            <span class="dir-name">书</span>
+            <span class="dir-sub">POPLAB《波普实验》</span>
+            <span class="dir-count">22 面 / 经折装</span>
+          </a></li>
+          <li><a href="#packaging">
+            <span class="dir-no">03</span>
+            <span class="dir-name">包装</span>
+            <span class="dir-sub">大白兔奶糖</span>
+            <span class="dir-count">5 种盒型</span>
+          </a></li>
+          <li><a href="#method">
+            <span class="dir-no">04</span>
+            <span class="dir-name">做法</span>
+            <span class="dir-sub">两个项目，怎么做的</span>
+            <span class="dir-count">想 · 试 · 排 · 交</span>
+          </a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ============ 01 海报 ============ -->
+    <section class="room room-posters" id="posters" aria-labelledby="posters-title">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-side">
+            <span class="room-num" aria-hidden="true">01</span>
+            <span class="room-name">展区 01 / 海报</span>
+            <span class="room-en">POSTERS</span>
+          </div>
+          <div class="room-main">
+            <h2 id="posters-title">先让人停下来。</h2>
+            <p class="room-lead">南洋理通是现在的主项目（课程作业）；后面 12 张是早期海报，分品牌海报与公共倡议两组。都是课程与自主练习，不是商业委托。</p>
+          </div>
+        </header>
+
+        <div class="sukean">
+          <div class="work-head">
+            <h3>南洋理通 · 青年身体观察</h3>
+            <p class="work-meta">课程作业 / 品牌海报 / 3 × A3 / 2026 / 已交</p>
+          </div>
+          <div class="triptych" role="group" aria-label="南洋理通海报三张">
+            <figure class="plate">
+              <a href="assets/works/full/s01.webp" data-gallery="sukean" data-work="s01" data-title="南洋理通 · 青年身体观察 01" data-meta="课程作业 / 品牌海报 / 3 × A3 / 2026 / 已交" aria-label="打开南洋理通海报 01 的灯箱">
+                <img src="assets/works/thumb/s01.webp" alt="南洋理通海报 01：备考久坐的女生坐在书桌前，蓝色大标题「把从容，喷回来」，前方是产品瓶。" width="919" height="1300" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span class="plate-no">01</span><span>备考久坐</span></figcaption>
+            </figure>
+            <figure class="plate">
+              <a href="assets/works/full/s02.webp" data-gallery="sukean" data-work="s02" data-title="南洋理通 · 青年身体观察 02" data-meta="课程作业 / 品牌海报 / 3 × A3 / 2026 / 已交" aria-label="打开南洋理通海报 02 的灯箱">
+                <img src="assets/works/thumb/s02.webp" alt="南洋理通海报 02：傍晚跑道上的运动人物，蓝色大标题与产品瓶。" width="919" height="1300" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span class="plate-no">02</span><span>运动后</span></figcaption>
+            </figure>
+            <figure class="plate">
+              <a href="assets/works/full/s03.webp" data-gallery="sukean" data-work="s03" data-title="南洋理通 · 青年身体观察 03" data-meta="课程作业 / 品牌海报 / 3 × A3 / 2026 / 已交" aria-label="打开南洋理通海报 03 的灯箱">
+                <img src="assets/works/thumb/s03.webp" alt="南洋理通海报 03：深色空间里侧身的人物，蓝色大标题与产品瓶。" width="919" height="1300" loading="lazy" decoding="async">
+              </a>
+              <figcaption><span class="plate-no">03</span><span>旅行暴走</span></figcaption>
+            </figure>
+          </div>
+          <div class="triptych-nav" data-triptych-nav hidden>
+            <button class="rail-btn rail-step" type="button" data-triptych-prev aria-label="上一张海报">‹</button>
+            <button class="rail-btn rail-step" type="button" data-triptych-next aria-label="下一张海报">›</button>
+            <span class="triptych-hint">左右拖动查看全部 3 张</span>
+            <span class="rail-progress" aria-hidden="true"><i data-triptych-bar></i></span>
+          </div>
+          <p class="work-note">备考久坐、运动后、旅行暴走：三种身体状态各一张。蓝色大标题负责在远处被看见，人物与产品负责停下来之后被读到。</p>
+        </div>
+
+        <div class="early">
+          <div class="section-head">
+            <h3>早期海报</h3>
+            <p class="section-meta">12 张 / 2 组</p>
+            <p class="section-hint">缓慢自动滚动；悬停、触摸或拖动可暂停</p>
+          </div>
+
+          <div class="rail" data-rail aria-label="早期海报横条">
+            <div class="rail-scroller" tabindex="0" role="region" aria-label="早期海报横条：品牌海报 6 张、公共倡议 6 张，可左右拖动">
+              <div class="rail-track poster-track">
+                <div class="rail-group">
+                  <span class="rg-no">A</span>
+                  <span class="rg-name">品牌海报</span>
+                  <span class="rg-meta">6 张 / 课程练习</span>
+                  <span class="rg-note">AI 底图<br>+ 手作分层</span>
+                </div>
+                <a class="rail-card poster-card" href="assets/works/full/h14.webp" data-gallery="posters" data-work="h14" data-title="至止" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h14.webp" alt="至止洗发水海报：暖米色的静物台上摆着棕色瓶罐、松枝和白色头梳，右上角是「至止」字标。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">至止</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h03.webp" data-gallery="posters" data-work="h03" data-title="海露" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h03.webp" alt="海露滴眼液海报：浅蓝天空与山谷草地间，一部手机立在画面里，玻璃酸钠滴眼液瓶的拟人角色背着包走在草地上，右下是产品盒与瓶；标题「眼睛，也有自己的小假期。」" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">海露</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h16.webp" data-gallery="posters" data-work="h16" data-title="百利得" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h16.webp" alt="百利得酒广告：绿色背景中一只手举着橙色酒瓶，瓶身写着 22，旁边是穿蓝衣的年轻男子。" width="733" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">百利得</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h04.webp" data-gallery="posters" data-work="h04" data-title="养元青 · 头油" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h04.webp" alt="养元青头油海报：办公室里抓头的动画人物，右侧是产品瓶与「头等大事 不愁」字样。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">养元青 · 头油</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h05.webp" data-gallery="posters" data-work="h05" data-title="养元青 · 炸毛" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h05.webp" alt="养元青炸毛海报：夜里对着电脑的动画人物与产品瓶，标题「头等大事 不愁」。" width="777" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">养元青 · 炸毛</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h06.webp" data-gallery="posters" data-work="h06" data-title="养元青 · 头皮屑" data-meta="品牌海报 / 课程与自主练习">
+                  <img src="assets/works/thumb/h06.webp" alt="养元青头皮屑海报：抓头的动画人物、产品瓶与成分说明。" width="777" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">养元青 · 头皮屑</span><span class="rail-cat">品牌海报</span></span>
+                </a>
+
+                <div class="rail-group rail-group-b">
+                  <span class="rg-no">B</span>
+                  <span class="rg-name">公共倡议</span>
+                  <span class="rg-meta">6 张 / 课程练习</span>
+                  <span class="rg-note">AI 底图<br>+ PS</span>
+                </div>
+                <a class="rail-card poster-card" href="assets/works/full/h08.webp" data-gallery="posters" data-work="h08" data-title="HPV · 校园健康共防" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h08.webp" alt="HPV 校园健康共防倡议海报：两名学生坐在台阶上阅读宣传册，蓝绿色标题「HPV 预防，不分你我」。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">HPV · 校园健康共防</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h09.webp" data-gallery="posters" data-work="h09" data-title="HPV · 青春奔跑" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h09.webp" alt="HPV 青春奔跑共防海报：一男一女在跑道上奔跑，蓝色标题「预防 HPV，现在就差你上场」。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">HPV · 青春奔跑</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h10.webp" data-gallery="posters" data-work="h10" data-title="吉林公益 · 信仰之路" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h10.webp" alt="吉林公益「信仰之路」海报：红色党旗、革命旧址与山峦。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">吉林公益 · 信仰之路</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h11.webp" data-gallery="posters" data-work="h11" data-title="吉林公益 · 时光有印" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h11.webp" alt="吉林公益「时光有印」海报：天坛古建、城市天际线与文化遗产字样。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">吉林公益 · 时光有印</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h12.webp" data-gallery="posters" data-work="h12" data-title="吉林公益 · 一路四季" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h12.webp" alt="吉林公益「一路四季 吉林」海报：四季山川与一条穿过画面的公路。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">吉林公益 · 一路四季</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+                <a class="rail-card poster-card" href="assets/works/full/h13.webp" data-gallery="posters" data-work="h13" data-title="吉林公益 · 共生" data-meta="公共倡议 / 课程与自主练习">
+                  <img src="assets/works/thumb/h13.webp" alt="吉林公益「共生」海报：水滴形的绿色生态景观与城市剪影。" width="778" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">吉林公益 · 共生</span><span class="rail-cat">公共倡议</span></span>
+                </a>
+              </div>
+            </div>
+            <div class="rail-controls">
+              <button class="rail-btn rail-toggle" type="button" data-rail-toggle aria-label="暂停自动滚动">暂停</button>
+              <button class="rail-btn rail-step" type="button" data-rail-prev aria-label="上一张">‹</button>
+              <button class="rail-btn rail-step" type="button" data-rail-next aria-label="下一张">›</button>
+              <div class="rail-progress" aria-hidden="true"><i></i></div>
+            </div>
+          </div>
+
+          <p class="ai-note"><strong>物料说明</strong> 早期海报 12 张都是 AI 底图 + PS；其中品牌海报 6 张做了手作分层，公共倡议 6 张为 AI 底图 + PS。保留这些作品，让早期的工作方式也在页面上看得见。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 书 ============ -->
+    <section class="room room-books" id="books" aria-labelledby="books-title">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-side">
+            <span class="room-num" aria-hidden="true">02</span>
+            <span class="room-name">展区 02 / 书</span>
+            <span class="room-en">BOOK</span>
+          </div>
+          <div class="room-main">
+            <h2 id="books-title">把 22 面折成一条长卷。</h2>
+            <p class="room-lead">POPLAB《波普实验》：毕业设计展览作品。把波普的重复、错位和亮色，做成 22 面连续的翻阅节奏。</p>
+          </div>
+        </header>
+
+        <div class="book-top">
+          <dl class="spec-list">
+            <div><dt>页数</dt><dd>22 面</dd></div>
+            <div><dt>装帧</dt><dd>经折装</dd></div>
+            <div><dt>开本</dt><dd>100 × 200 mm</dd></div>
+            <div><dt>展开</dt><dd>约 2.2 m</dd></div>
+          </dl>
+          <a class="text-btn" href="assets/poplab-long.webp" data-open="long" data-work="long" aria-label="打开 POPLAB 整本展开灯箱">整本展开 <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="div-note">编辑结构、版式、印前与分层 PSD：我；页面素材：ComfyUI 出图流程，筛选与修图。</p>
+
+        <div class="section-head">
+          <h3>长卷</h3>
+          <p class="section-meta">P01–P22 / 原序</p>
+          <p class="section-hint">22 面原序；自动缓慢滚动，可暂停</p>
+        </div>
+
+        <div class="rail" data-rail aria-label="POPLAB 长卷横条">
+          <div class="rail-scroller" tabindex="0" role="region" aria-label="POPLAB 22 面横条，按原序排列，可左右拖动">
+            <div class="rail-track book-track">
+              <a class="rail-card book-card" href="assets/works/full/p01.webp" data-gallery="poplab" data-work="p01" data-title="P01 · 封面" data-meta="POPLAB《波普实验》/ 22 面 / 封面">
+                <img src="assets/works/thumb/p01.webp" alt="POPLAB 第 1 面封面：彩色波普字体 POPLAB 与人物剪影、网点色块。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P01 · 封面</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p02.webp" data-gallery="poplab" data-work="p02" data-title="P02 · WHY POP?" data-meta="POPLAB《波普实验》/ 22 面 / 为什么是波普">
+                <img src="assets/works/thumb/p02.webp" alt="POPLAB 第 2 面 WHY POP?：波普艺术代表图像拼贴、黄色底色与说明文字。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P02 · WHY POP?</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p03.webp" data-gallery="poplab" data-work="p03" data-title="P03 · CONTENTS" data-meta="POPLAB《波普实验》/ 22 面 / 目录">
+                <img src="assets/works/thumb/p03.webp" alt="POPLAB 第 3 面 CONTENTS：22 个实验的目录列表，黄色与白色版面。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P03 · CONTENTS</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p04.webp" data-gallery="poplab" data-work="p04" data-title="P04 · HOW TO USE" data-meta="POPLAB《波普实验》/ 22 面 / 使用说明">
+                <img src="assets/works/thumb/p04.webp" alt="POPLAB 第 4 面 HOW TO USE：五条使用说明，编号 01–05，彩色色块。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P04 · HOW TO USE</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p05.webp" data-gallery="poplab" data-work="p05" data-title="P05 · CMYK 分色实验" data-meta="POPLAB《波普实验》/ 22 面 / 分色">
+                <img src="assets/works/thumb/p05.webp" alt="POPLAB 第 5 面 CMYK 分色实验：洋红、黄、青、黑分色示意与人物图像。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P05 · CMYK 分色实验</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p06.webp" data-gallery="poplab" data-work="p06" data-title="P06 · OVERPRINT 叠印实验" data-meta="POPLAB《波普实验》/ 22 面 / 叠印">
+                <img src="assets/works/thumb/p06.webp" alt="POPLAB 第 6 面 OVERPRINT 叠印实验：彩色圆点与叠印色块实验。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P06 · OVERPRINT 叠印实验</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p07.webp" data-gallery="poplab" data-work="p07" data-title="P07 · DOT SCALE 网点大小" data-meta="POPLAB《波普实验》/ 22 面 / 网点">
+                <img src="assets/works/thumb/p07.webp" alt="POPLAB 第 7 面 DOT SCALE 网点大小：不同大小的网点与灰阶图案。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P07 · DOT SCALE 网点大小</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p08.webp" data-gallery="poplab" data-work="p08" data-title="P08 · HALFTONE 半调实验" data-meta="POPLAB《波普实验》/ 22 面 / 半调">
+                <img src="assets/works/thumb/p08.webp" alt="POPLAB 第 8 面 HALFTONE 半调实验：人物面孔与半调网点处理。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P08 · HALFTONE 半调实验</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p09.webp" data-gallery="poplab" data-work="p09" data-title="P09 · MISREGISTER 错位实验" data-meta="POPLAB《波普实验》/ 22 面 / 错位">
+                <img src="assets/works/thumb/p09.webp" alt="POPLAB 第 9 面 MISREGISTER 错位实验：人物图像与彩色错位版。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P09 · MISREGISTER 错位实验</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p10.webp" data-gallery="poplab" data-work="p10" data-title="P10 · REPETITION 重复实验" data-meta="POPLAB《波普实验》/ 22 面 / 重复">
+                <img src="assets/works/thumb/p10.webp" alt="POPLAB 第 10 面 REPETITION 重复实验：同一图像以多格重复排列。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P10 · REPETITION 重复实验</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p11.webp" data-gallery="poplab" data-work="p11" data-title="P11 · VARIATION 图形变奏" data-meta="POPLAB《波普实验》/ 22 面 / 变奏">
+                <img src="assets/works/thumb/p11.webp" alt="POPLAB 第 11 面 VARIATION 图形变奏：人脸在网格中重复并改变颜色。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P11 · VARIATION 图形变奏</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p12.webp" data-gallery="poplab" data-work="p12" data-title="P12 · POPLAB / 一本关于波普艺术的书" data-meta="POPLAB《波普实验》/ 22 面 / 章节页">
+                <img src="assets/works/thumb/p12.webp" alt="POPLAB 第 12 面：波普球体、黄底与「POPLAB 一本关于波普艺术的书」文字。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P12 · POPLAB</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p13.webp" data-gallery="poplab" data-work="p13" data-title="P13 · PART TWO / 章首页" data-meta="POPLAB《波普实验》/ 22 面 / 章首页">
+                <img src="assets/works/thumb/p13.webp" alt="POPLAB 第 13 面 PART TWO 章首页：彩色条带与章节标题。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P13 · PART TWO</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p14.webp" data-gallery="poplab" data-work="p14" data-title="P14 · TYPE IMAGE 文字图像化" data-meta="POPLAB《波普实验》/ 22 面 / 文字图像">
+                <img src="assets/works/thumb/p14.webp" alt="POPLAB 第 14 面 TYPE IMAGE 文字图像化：POP 字样与彩块叠印。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P14 · TYPE IMAGE</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p15.webp" data-gallery="poplab" data-work="p15" data-title="P15 · TYPE / 文字的形状" data-meta="POPLAB《波普实验》/ 22 面 / 文字形状">
+                <img src="assets/works/thumb/p15.webp" alt="POPLAB 第 15 面 TYPE 文字的形状：POPLAB 字母变形与点状纹理。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P15 · TYPE</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p16.webp" data-gallery="poplab" data-work="p16" data-title="P16 · COMIC FONT 漫画字体" data-meta="POPLAB《波普实验》/ 22 面 / 漫画字体">
+                <img src="assets/works/thumb/p16.webp" alt="POPLAB 第 16 面 COMIC FONT 漫画字体：BANG! 等拟声词与网点。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P16 · COMIC FONT</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p17.webp" data-gallery="poplab" data-work="p17" data-title="P17 · COLLISION 图形碰撞" data-meta="POPLAB《波普实验》/ 22 面 / 图形碰撞">
+                <img src="assets/works/thumb/p17.webp" alt="POPLAB 第 17 面 COLLISION 图形碰撞：人物头像与彩色圆形叠加。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P17 · COLLISION</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p18.webp" data-gallery="poplab" data-work="p18" data-title="P18 · NEGATIVE SPACE 留白实验" data-meta="POPLAB《波普实验》/ 22 面 / 留白">
+                <img src="assets/works/thumb/p18.webp" alt="POPLAB 第 18 面 NEGATIVE SPACE 留白实验：人物肖像与紫色斜线、留白。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P18 · NEGATIVE SPACE</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p19.webp" data-gallery="poplab" data-work="p19" data-title="P19 · RHYTHM 色彩节奏" data-meta="POPLAB《波普实验》/ 22 面 / 色彩节奏">
+                <img src="assets/works/thumb/p19.webp" alt="POPLAB 第 19 面 RHYTHM 色彩节奏：彩色人物肖像、色条与色块。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P19 · RHYTHM</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p20.webp" data-gallery="poplab" data-work="p20" data-title="P20 · TOGETHER 综合实验" data-meta="POPLAB《波普实验》/ 22 面 / 综合">
+                <img src="assets/works/thumb/p20.webp" alt="POPLAB 第 20 面 TOGETHER 综合实验：波普拼贴人物与 POP ART 字样。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P20 · TOGETHER</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p21.webp" data-gallery="poplab" data-work="p21" data-title="P21 · SPREAD / 跨页实验·左" data-meta="POPLAB《波普实验》/ 22 面 / 跨页实验·左">
+                <img src="assets/works/thumb/p21.webp" alt="POPLAB 第 21 面 SPREAD 跨页实验·左：彩色网点与图形叠印。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P21 · SPREAD</span></span>
+              </a>
+              <a class="rail-card book-card" href="assets/works/full/p22.webp" data-gallery="poplab" data-work="p22" data-title="P22 · SPREAD / 跨页实验·右" data-meta="POPLAB《波普实验》/ 22 面 / 跨页实验·右">
+                <img src="assets/works/thumb/p22.webp" alt="POPLAB 第 22 面 SPREAD 跨页实验·右：重叠的 POP 字样与网点。" width="500" height="1000" loading="lazy" decoding="async">
+                <span class="rail-cap"><span class="rail-name">P22 · SPREAD</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="rail-controls">
+            <button class="rail-btn rail-toggle" type="button" data-rail-toggle aria-label="暂停自动滚动">暂停</button>
+            <button class="rail-btn rail-step" type="button" data-rail-prev aria-label="上一张">‹</button>
+            <button class="rail-btn rail-step" type="button" data-rail-next aria-label="下一张">›</button>
+            <div class="rail-progress" aria-hidden="true"><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 包装 ============ -->
+    <section class="room room-packaging" id="packaging" aria-labelledby="packaging-title">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-side">
+            <span class="room-num" aria-hidden="true">03</span>
+            <span class="room-name">展区 03 / 包装</span>
+            <span class="room-en">PACKAGING</span>
+          </div>
+          <div class="room-main">
+            <h2 id="packaging-title">让盒子被拿起来。</h2>
+            <p class="room-lead">大白兔奶糖 · 包装系统。从一张盖面、一只小兔和一片草地，延展到五种盒型；3D 与实物用来检查它立起来之后是否还成立。</p>
+            <p class="work-meta">课程项目 / 5 种盒型 / 6 张展开图 / 3 张 3D / 3 张实物 / 2026</p>
+            <p class="work-note">同一个角色与版式规则，换五种盒型、换五个面，都要成立。</p>
+            <p class="ai-note"><strong>物料说明</strong> 盖面与小兔为 AIGC 后挑选；做五种盒型结构、版式、3D 与实物呈现。</p>
+          </div>
+        </header>
+
+        <div class="pack-block">
+          <div class="section-head">
+            <h3>展开图</h3>
+            <p class="section-meta">Dielines / 6 张 / 3 组</p>
+            <p class="section-hint">缓慢自动滚动；悬停、触摸或拖动可暂停</p>
+          </div>
+          <div class="rail pack-rail" data-rail>
+            <div class="rail-scroller" tabindex="0" role="region" aria-label="包装展开图横条：礼盒与立式盒、爆炸盒、七棱锥与天地盖共 6 张，可左右拖动">
+              <div class="rail-track pack-track">
+                <div class="rail-group pack-group">
+                  <span class="rg-no">01</span>
+                  <span class="rg-name">礼盒 + 立式盒</span>
+                  <span class="rg-meta">2 张 / 平面展开</span>
+                </div>
+                <a class="rail-card pack-card" href="assets/works/full/w01.webp" data-gallery="packaging" data-work="w01" data-title="礼盒 · 平面展开" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w01.webp" alt="大白兔礼盒平面展开图：奶白底盒身，印有草地、兔子与产品。" width="571" height="907" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">礼盒 · 平面展开</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w06.webp" data-gallery="packaging" data-work="w06" data-title="立式盒 · 平面展开" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w06.webp" alt="大白兔立式盒平面展开图：盒身四面的兔子、产品与文字。" width="1090" height="907" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">立式盒 · 平面展开</span></span>
+                </a>
+                <div class="rail-group pack-group">
+                  <span class="rg-no">02</span>
+                  <span class="rg-name">爆炸盒 · 上盖 + 下底</span>
+                  <span class="rg-meta">2 张 / 平面展开</span>
+                </div>
+                <a class="rail-card pack-card" href="assets/works/full/w03.webp" data-gallery="packaging" data-work="w03" data-title="爆炸盒 · 上盖" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w03.webp" alt="大白兔爆炸盒上盖平面展开图：奶白底面上排列蓝红圆形图案。" width="951" height="907" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">爆炸盒 · 上盖</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w04.webp" data-gallery="packaging" data-work="w04" data-title="爆炸盒 · 下底" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w04.webp" alt="大白兔爆炸盒下底平面展开图：中央蓝色圆形标识与红色兔子图案。" width="860" height="907" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">爆炸盒 · 下底</span></span>
+                </a>
+                <div class="rail-group pack-group">
+                  <span class="rg-no">03</span>
+                  <span class="rg-name">七棱锥 + 天地盖</span>
+                  <span class="rg-meta">2 张 / 平面展开</span>
+                </div>
+                <a class="rail-card pack-card" href="assets/works/full/w05.webp" data-gallery="packaging" data-work="w05" data-title="七棱锥 · 平面展开" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w05.webp" alt="大白兔七棱锥盒平面展开图：扇形结构展开，白底蓝红图案。" width="582" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">七棱锥 · 平面展开</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w02.webp" data-gallery="packaging" data-work="w02" data-title="天地盖 · 平面展开" data-meta="课程项目 / 展开图">
+                  <img src="assets/works/thumb/w02.webp" alt="大白兔天地盖平面展开图：盖与底的刀线、红色与金色文字。" width="1100" height="445" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">天地盖 · 平面展开</span></span>
+                </a>
+              </div>
+            </div>
+            <div class="rail-controls">
+              <button class="rail-btn rail-toggle" type="button" data-rail-toggle aria-label="暂停展开图自动滚动">暂停</button>
+              <button class="rail-btn rail-step" type="button" data-rail-prev aria-label="展开图上一张">‹</button>
+              <button class="rail-btn rail-step" type="button" data-rail-next aria-label="展开图下一张">›</button>
+              <div class="rail-progress" aria-hidden="true"><i></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pack-block pack-block-3d">
+          <div class="section-head">
+            <h3>结构与实物</h3>
+            <p class="section-meta">3D / 3 张 · 实物 / 3 张</p>
+            <p class="section-hint">缓慢自动滚动；悬停、触摸或拖动可暂停</p>
+          </div>
+          <div class="rail pack-rail" data-rail>
+            <div class="rail-scroller" tabindex="0" role="region" aria-label="包装结构与实物横条：3D 结构 3 张、实物 3 张，可左右拖动">
+              <div class="rail-track pack-track">
+                <div class="rail-group pack-group">
+                  <span class="rg-no">A</span>
+                  <span class="rg-name">结构 / 3D</span>
+                  <span class="rg-meta">3 张 / 从合盖到开盖</span>
+                </div>
+                <a class="rail-card pack-card" href="assets/works/full/w07.webp" data-gallery="packaging" data-work="w07" data-title="合盖 · 前右" data-meta="课程项目 / 3D 结构">
+                  <img src="assets/works/thumb/w07.webp" alt="大白兔立式盒 3D 图：合盖状态，前右侧视角，白色盒身上印着小兔与文字。" width="914" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">合盖 · 前右</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w08.webp" data-gallery="packaging" data-work="w08" data-title="开盖 · 前右" data-meta="课程项目 / 3D 结构">
+                  <img src="assets/works/thumb/w08.webp" alt="大白兔立式盒 3D 图：开盖状态，前右侧视角，能看见盒盖与内装。" width="914" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">开盖 · 前右</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w09.webp" data-gallery="packaging" data-work="w09" data-title="背面 · 左后" data-meta="课程项目 / 3D 结构">
+                  <img src="assets/works/thumb/w09.webp" alt="大白兔立式盒 3D 图：背面视角，左后方，蓝色圆形标识与产品信息。" width="915" height="1100" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">背面 · 左后</span></span>
+                </a>
+                <div class="rail-group pack-group">
+                  <span class="rg-no">B</span>
+                  <span class="rg-name">实物</span>
+                  <span class="rg-meta">3 张 / 真实尺寸</span>
+                </div>
+                <a class="rail-card pack-card" href="assets/works/full/w10.webp" data-gallery="packaging" data-work="w10" data-title="四款正面" data-meta="课程项目 / 实物">
+                  <img src="assets/works/thumb/w10.webp" alt="大白兔四款包装实物正面照片：礼盒、天地盖、立式盒与七棱锥等摆在白色台面。" width="1100" height="825" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">四款正面</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w11.webp" data-gallery="packaging" data-work="w11" data-title="四款背面" data-meta="课程项目 / 实物">
+                  <img src="assets/works/thumb/w11.webp" alt="大白兔四款包装实物背面照片：盒身背面与底部信息。" width="1100" height="825" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">四款背面</span></span>
+                </a>
+                <a class="rail-card pack-card" href="assets/works/full/w12.webp" data-gallery="packaging" data-work="w12" data-title="侧后视角" data-meta="课程项目 / 实物">
+                  <img src="assets/works/thumb/w12.webp" alt="大白兔四款包装实物侧后视角照片。" width="1100" height="825" loading="lazy" decoding="async">
+                  <span class="rail-cap"><span class="rail-name">侧后视角</span></span>
+                </a>
+              </div>
+            </div>
+            <div class="rail-controls">
+              <button class="rail-btn rail-toggle" type="button" data-rail-toggle aria-label="暂停结构实物自动滚动">暂停</button>
+              <button class="rail-btn rail-step" type="button" data-rail-prev aria-label="结构实物上一张">‹</button>
+              <button class="rail-btn rail-step" type="button" data-rail-next aria-label="结构实物下一张">›</button>
+              <div class="rail-progress" aria-hidden="true"><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 做法 ============ -->
+    <section class="room room-method" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-side">
+            <span class="room-num" aria-hidden="true">04</span>
+            <span class="room-name">展区 04 / 做法</span>
+            <span class="room-en">PROCESS</span>
+          </div>
+          <div class="room-main">
+            <h2 id="method-title">一张图之前，先做很多决定。</h2>
+            <p class="room-lead">两个项目，两种做法。工具不一样，但顺序差不多：先把问题想清楚，再试、再排、再交出去。</p>
+          </div>
+        </header>
+
+        <div class="verbs">
+          <div class="verb">
+            <span class="verb-no">01</span>
+            <span class="verb-char" aria-hidden="true">想</span>
+            <h3>先想清楚。</h3>
+            <p>先把问题、对象和限制说清楚；为什么做，比做什么先定。</p>
+          </div>
+          <div class="verb">
+            <span class="verb-no">02</span>
+            <span class="verb-char" aria-hidden="true">试</span>
+            <h3>先试起来。</h3>
+            <p>手做、AIGC、3D、PS 都是试；工具给选项，不替我做决定。</p>
+          </div>
+          <div class="verb">
+            <span class="verb-no">03</span>
+            <span class="verb-char" aria-hidden="true">排</span>
+            <h3>排成关系。</h3>
+            <p>把字、图、产品排成关系；一套东西要有同一套规则。</p>
+          </div>
+          <div class="verb">
+            <span class="verb-no">04</span>
+            <span class="verb-char" aria-hidden="true">交</span>
+            <h3>交得出去。</h3>
+            <p>交付前检查尺寸、印前、实物和文件；能被用，才算做完。</p>
+          </div>
+        </div>
+
+        <article class="case">
+          <div class="case-copy">
+            <p class="case-label">案例 01 / 南洋理通</p>
+            <h3>三种身体状态，三张一组。</h3>
+            <dl>
+              <div><dt>为什么</dt><dd>把备考久坐、运动后、旅行暴走三种身体状态，做成一眼能读的海报。先让人看到自己，再看到产品。</dd></div>
+              <div><dt>我做了什么</dt><dd>定三种状态与标题；选图、修图、排版与印前。场景与图鉴人物由 AIGC 辅助生成。</dd></div>
+              <div><dt>怎么把关</dt><dd>缩到手机尺寸，蓝色大标题是否还先被读到；三张并排，是不是一套。</dd></div>
+            </dl>
+          </div>
+          <div class="case-evidence">
+            <a class="ev-link" href="assets/works/full/s04.webp" data-gallery="sukean" data-work="s04" data-title="南洋理通 · 系列总览" data-meta="系列证据 / 三张并置">
+              <img src="assets/works/thumb/s04.webp" alt="南洋理通系列总览：三张海报并排，展示同一套标题与产品规则。" width="1500" height="711" loading="lazy" decoding="async">
+            </a>
+            <p class="ev-cap">系列总览 / 三张并置</p>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-copy">
+            <p class="case-label">案例 02 / POPLAB</p>
+            <h3>22 面，先排出一条翻阅节奏。</h3>
+            <dl>
+              <div><dt>为什么</dt><dd>把波普的重复、错位和亮色，做成 22 面连续的翻阅节奏；不是 22 张独立海报。</dd></div>
+              <div><dt>我做了什么</dt><dd>定编辑结构与版式；搭 ComfyUI 出图流程，筛选与修图；完成印前与分层 PSD。</dd></div>
+              <div><dt>怎么把关</dt><dd>一页一页翻，节奏有没有断；字与图的关系缩小时是否还成立；最后能不能印、能不能改。</dd></div>
+            </dl>
+          </div>
+          <div class="case-evidence">
+            <div class="strip-window" tabindex="0" role="region" aria-label="POPLAB 整本展开长图，可横向滚动；点击打开灯箱">
+              <a class="ev-link strip-link" href="assets/poplab-long.webp" data-gallery="long" data-work="long" data-title="整本展开" data-meta="POPLAB《波普实验》/ 22 面 / 约 2.2 m" data-type="long">
+                <img src="assets/poplab-long.webp" alt="POPLAB 22 面整本展开长图。" width="6160" height="560" loading="lazy" decoding="async">
+              </a>
+            </div>
+            <p class="ev-cap">整本展开 / 22 面 / 约 2.2 m <span class="ev-hint">／ 横向拖动，点击看全展开</span></p>
+          </div>
+        </article>
+
+        <div class="checks">
+          <div class="checks-head">
+            <p class="case-label">交付前</p>
+            <h3>交付前，我会过五道检查。</h3>
+          </div>
+          <ol class="check-list">
+            <li><span class="check-no">01</span><h4>远看</h4><p>标题 / 主题是否一眼成立。</p></li>
+            <li><span class="check-no">02</span><h4>近看</h4><p>字、图、产品信息是否打架。</p></li>
+            <li><span class="check-no">03</span><h4>一套</h4><p>系列有没有同一套规则。</p></li>
+            <li><span class="check-no">04</span><h4>实体</h4><p>盒型、3D、实物是否对得上。</p></li>
+            <li><span class="check-no">05</span><h4>交付</h4><p>尺寸、出血、分辨率、分层文件是否齐。</p></li>
+          </ol>
+        </div>
+
+        <p class="closing-quote"><span class="quote-line">AI 扩大选项，</span><span class="quote-line">判断留给我。</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section class="room room-contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-side">
+            <span class="room-num" aria-hidden="true">05</span>
+            <span class="room-name">联系</span>
+            <span class="room-en">CONTACT</span>
+          </div>
+          <div class="room-main">
+            <h2 id="contact-title">有想做的项目，<br>把 brief 发来。</h2>
+          </div>
+        </header>
+
+        <div class="contact-body">
+          <div class="contact-main">
+            <p class="contact-label">邮件 / EMAIL</p>
+            <p class="contact-email"><a href="mailto:18958988568@189.com">18958988568@189.com</a></p>
+            <div class="contact-line">
+              <p class="contact-phone"><a href="tel:+8618958988568">189 5898 8568</a></p>
+              <button class="copy-btn" type="button" data-copy-email="18958988568@189.com">复制邮箱</button>
+              <span class="copy-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="contact-side">
+            <dl class="contact-list">
+              <div><dt>可接</dt><dd>包装 / 品牌视觉 / 海报 / 书籍设计</dd></div>
+              <div><dt>实习</dt><dd>寒假全职；开学后每周 3 个全天</dd></div>
+              <div><dt>所在</dt><dd>长春 / 可远程</dd></div>
+            </dl>
+            <div class="contact-about">
+              <p>孙载博 / 长春工业大学人文信息学院 · 视觉传达设计</p>
+              <p>也欢迎艺术与设计相关实习（视觉设计 / 插画 / 书籍与包装方向）。</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-foot">
+          <span>© 2026 孙载博</span>
+          <span>视觉传达设计 · 长春</span>
+          <a href="#top">返回顶部 ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 手机目录 ============ -->
+  <dialog class="menu" id="mobile-menu" aria-labelledby="menu-title">
+    <div class="menu-inner">
+      <div class="menu-top">
+        <h2 id="menu-title">目录 <span>CONTENTS</span></h2>
+        <button class="menu-close" type="button" data-menu-close aria-label="关闭目录">关闭 ×</button>
+      </div>
+      <ol class="menu-list">
+        <li><a href="#posters"><span class="menu-no">01</span><span class="menu-name">海报</span><span class="menu-en">POSTERS</span></a></li>
+        <li><a href="#books"><span class="menu-no">02</span><span class="menu-name">书</span><span class="menu-en">BOOK</span></a></li>
+        <li><a href="#packaging"><span class="menu-no">03</span><span class="menu-name">包装</span><span class="menu-en">PACKAGING</span></a></li>
+        <li><a href="#method"><span class="menu-no">04</span><span class="menu-name">做法</span><span class="menu-en">PROCESS</span></a></li>
+        <li><a href="#contact"><span class="menu-no">05</span><span class="menu-name">联系</span><span class="menu-en">CONTACT</span></a></li>
+      </ol>
+      <div class="menu-foot">
+        <a href="#top">回到顶部 ↑</a>
+        <span>孙载博 · 作品集 2026</span>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ 灯箱 ============ -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lb-shell">
+      <header class="lb-top">
+        <p class="lb-count"><span id="lb-index">01</span> <span class="lb-slash">/</span> <span id="lb-total">12</span></p>
+        <button class="lb-close" type="button" data-lb-close aria-label="关闭灯箱">关闭 ×</button>
+      </header>
+      <div class="lb-stage">
+        <button class="lb-nav lb-prev" type="button" data-lb-prev aria-label="上一张">‹</button>
+        <div class="lb-media" data-lb-media>
+          <img id="lb-img" alt="" decoding="async">
+          <p class="lb-error" id="lb-error" hidden></p>
+        </div>
+        <button class="lb-nav lb-next" type="button" data-lb-next aria-label="下一张">›</button>
+      </div>
+      <footer class="lb-bottom">
+        <div class="lb-text">
+          <h2 id="lb-title"></h2>
+          <p id="lb-meta"></p>
+        </div>
+        <div class="lb-tools" role="group" aria-label="缩放">
+          <button class="lb-tool" type="button" data-lb-zoom-out aria-label="缩小">−</button>
+          <output class="lb-zoom" id="lb-zoom" aria-label="缩放比例">100%</output>
+          <button class="lb-tool" type="button" data-lb-zoom-in aria-label="放大">+</button>
+          <button class="lb-tool lb-fit" type="button" data-lb-reset>适应</button>
+        </div>
+        <p class="lb-hint" id="lb-hint">双击或双指放大；拖动查看；Esc 关闭</p>
+      </footer>
+    </div>
+  </dialog>
+</body>
+</html>
