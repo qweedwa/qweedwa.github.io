@@ -118,20 +118,6 @@ ol,ul,dl,dd{margin:0;padding:0}
 .ai-note{margin:28px 0 0;max-width:44em;padding-left:16px;border-left:1px solid var(--blue);font-size:13px;line-height:1.8;color:var(--muted)}
 .ai-note strong{font-weight:600;color:var(--ink);margin-right:6px}
 
-/* ============ AIGC poster ============ */
-.aigc{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding-top:24px}
-.aigc-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,64px);align-items:start}
-.aigc-poster{margin:0;min-width:0}
-.aigc-poster a{display:block;overflow:hidden;text-decoration:none}
-.aigc-poster img{display:block;width:100%;height:auto;transition:opacity .18s}
-.aigc-poster a:hover img{opacity:.88}
-.aigc-poster figcaption{display:flex;gap:10px;align-items:baseline;margin-top:10px;font-size:12px;line-height:1.6;color:var(--muted)}
-.aigc-copy{max-width:27em;padding-top:clamp(4px,2vw,20px)}
-.aigc-tag{display:inline-block;margin:0 0 22px;padding:5px 10px;border:1px solid var(--blue);font-size:12px;line-height:1.4;letter-spacing:.12em;color:var(--blue)}
-.aigc-quote{font-family:var(--serif);font-weight:700;font-size:clamp(30px,3.3vw,46px);line-height:1.28;letter-spacing:-.02em;margin:0 0 20px}
-.aigc-desc{font-size:15px;line-height:1.85;color:var(--muted);margin:0 0 18px;max-width:30em}
-.aigc-meta{font-size:12px;letter-spacing:.04em;line-height:1.6;color:var(--muted);margin:0}
-
 /* ============ rails ============ */
 .rail{margin-top:6px}
 .rail-scroller{margin-inline:calc(var(--gutter) * -1);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior-x:contain;touch-action:pan-y;cursor:grab;outline-offset:-2px}
@@ -360,9 +346,6 @@ html.dialog-open,html.dialog-open body{overflow:hidden}
   .room-lead{font-size:16px;line-height:1.8}
   .work-head{gap:8px 16px;margin-bottom:16px}
   .work-head h3{font-size:26px}
-  .aigc-grid{grid-template-columns:minmax(0,1fr);gap:24px}
-  .aigc-copy{max-width:none;padding-top:0}
-  .aigc-quote{font-size:clamp(28px,7.4vw,38px)}
   .work-note{font-size:14px;margin-top:22px}
   .section-head{gap:4px 12px}
   .section-hint{margin-left:0;flex-basis:100%}
