@@ -117,6 +117,30 @@ ol,ul,dl,dd{margin:0;padding:0}
 .section-hint{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 0 auto}
 .ai-note{margin:28px 0 0;max-width:44em;padding-left:16px;border-left:1px solid var(--blue);font-size:13px;line-height:1.8;color:var(--muted)}
 .ai-note strong{font-weight:600;color:var(--ink);margin-right:6px}
+.ai-note a,.div-note a,.work-note a{color:var(--ink);text-decoration-color:var(--blue);text-underline-offset:.18em}
+.ai-note a:hover,.div-note a:hover,.work-note a:hover{text-decoration-thickness:2px}
+
+/* ============ AI 使用说明（展区 04） ============ */
+.ai-use{border-top:1px solid var(--line-dark);margin-top:clamp(20px,3vw,36px);padding-top:clamp(40px,5vw,60px)}
+.ai-use-head{max-width:52em;margin-bottom:28px}
+.ai-use-head h3{font-size:clamp(26px,2.6vw,38px);line-height:1.22;letter-spacing:-.02em;color:var(--paper);max-width:18em;margin-bottom:16px}
+.ai-use-lead{font-size:14px;line-height:1.85;color:var(--muted-light);max-width:46em}
+.ai-table-wrap{margin-top:6px}
+.ai-table{width:100%;border-collapse:collapse;text-align:left}
+.ai-table caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ai-table th,.ai-table td{padding:18px 16px;vertical-align:top;text-align:left;border-top:1px solid var(--line-dark);font-weight:400}
+.ai-table tr:last-child th,.ai-table tr:last-child td{border-bottom:1px solid var(--line-dark)}
+.ai-table thead th{padding:0 16px 10px;border-top:0;font-size:11px;letter-spacing:.12em;line-height:1.6;color:var(--blue-lift)}
+.ai-table tbody th{width:18%;padding-left:0;font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--muted-light)}
+.ai-table tbody td{font-size:13.5px;line-height:1.85;color:var(--muted-light)}
+.ai-table tbody td:last-child{padding-right:0}
+.ai-work{display:block;font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.35;letter-spacing:-.01em;color:var(--paper);margin-bottom:6px}
+.ai-part{display:block;font-size:12px;line-height:1.65;color:var(--blue-lift);margin-top:3px}
+.ai-part + .ai-part{color:var(--muted-light)}
+.ai-tool{display:inline-block;margin-right:6px;padding:1px 6px;border:1px solid var(--line-dark);font-size:11.5px;line-height:1.7;letter-spacing:.02em;color:var(--paper);white-space:nowrap}
+.ai-llm{margin-top:28px;padding-top:22px;border-top:1px solid var(--line-dark);display:grid;gap:10px}
+.ai-llm p{font-size:13px;line-height:1.85;color:var(--muted-light);max-width:64em}
+.ai-llm strong{display:inline-block;min-width:4.5em;margin-right:8px;font-weight:600;color:var(--paper)}
 
 /* ============ rails ============ */
 .rail{margin-top:6px}
@@ -406,6 +430,20 @@ html.dialog-open,html.dialog-open body{overflow:hidden}
   .lb-hint{font-size:12px}
   .contact-label{font-size:12px}
   .contact-phone a{font-size:17px}
+  .ai-use{padding-top:34px}
+  .ai-use-head{margin-bottom:8px}
+  .ai-use-head h3{font-size:24px;max-width:none}
+  .ai-table{display:block}
+  .ai-table thead{display:none}
+  .ai-table,.ai-table tbody,.ai-table tr,.ai-table th,.ai-table td{display:block;width:100%}
+  .ai-table tr{padding:20px 0;border-top:1px solid var(--line-dark)}
+  .ai-table tr:last-child{border-bottom:1px solid var(--line-dark)}
+  .ai-table tbody th,.ai-table tbody td{border:0;padding:0}
+  .ai-table tbody th{width:auto;margin-bottom:12px}
+  .ai-table tbody td{padding-top:12px}
+  .ai-table tbody td::before{content:attr(data-label);display:block;margin-bottom:4px;font-size:11px;letter-spacing:.1em;line-height:1.6;color:var(--blue-lift)}
+  .ai-llm{margin-top:22px;padding-top:18px}
+  .ai-llm strong{display:block;margin-bottom:2px}
 }
 @media (max-width:360px){
   /* 320–360 窄屏：避免邮箱那行 nowrap 撑出容器，也避免页头目录按钮被挤成两行 */
